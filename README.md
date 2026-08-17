@@ -1,3 +1,5 @@
+
+
 # remote_driver
 远程遥控驾驶开发
 
@@ -73,7 +75,7 @@
 以dell作为遥控端
 以联想作为车载端
 
-两电脑设置 `/etc/hosts` 讲IP地址和用户名添加 （此处设置的用户名与设备名一致  dell：gao  lenovo：chen）
+两电脑设置 `/etc/hosts` 讲IP地址和主机名添加 （此处设置的主机名与设备名一致  dell：gao  lenovo：chen）
 
 在车载端启动`roscore`,同时在车载端运行 `rosrun tele_vehicle tele_vehicle `
 
